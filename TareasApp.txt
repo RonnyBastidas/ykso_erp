@@ -1,0 +1,1 @@
+- Añadir que cada dia 1 de comenzando un trimestre, se debe crear un nuevo registro de liquidacion.
